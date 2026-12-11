@@ -3,8 +3,8 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
  
 ## 📌 About Me
-- 💻 Seseorang yang suka mengoding
-- 🌱 Sedang mendalami dunia **Web Development**, **Data**, **Animasi**, dan **Software Engineering**
+- 💻 Someone who loves coding
+- 🌱 Currently diving deep into **Web Development**, **Data**, **Animation**, and **Software Engineering**
  
 ## 📊 GitHub Stats
 <p align="center">
